@@ -1,0 +1,29 @@
+# Genesis 2.0 Neutron Star — Planned Python Dependencies
+# STATUS: NOT INSTALLED YET (Phase 1 foundation only).
+# Do not install until Python interpreter/venv is approved and set up.
+# Versions are intentionally unpinned pending compatibility check with the chosen Python version.
+
+# Core data handling & Parquet inspection
+pandas
+pyarrow
+datasets
+huggingface_hub
+
+# Configs, validation & utilities
+pyyaml
+pydantic
+tqdm
+numpy
+
+# Tokenization audit (for length/budget analysis only; no training yet)
+transformers
+tokenizers
+
+# Testing & deterministic quality checks
+pytest
+ruff
+
+# Optional / deferred (add only if approved for later phases):
+# torch           # CPU-only or GPU depending on environment & team role
+# psutil          # Peak CPU RSS measurement for 1.75 GiB RAM gate
+# rapidfuzz       # Fast near-duplicate leakage checks

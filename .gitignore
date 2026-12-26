@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+hf_token*
+
+# Datasets (keep directory placeholders only)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/eval/*
+!data/eval/.gitkeep
+*.parquet
+*.arrow
+*.jsonl
+*.csv
+*.tsv
+
+# Models, checkpoints & quantized artifacts
+models/*
+!models/.gitkeep
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.gguf
+*.onnx
+
+# Large experiment/result binaries & scratch logs
+experiments/**/*.pt
+experiments/**/*.safetensors
+experiments/**/*.gguf
+results/**/*.parquet
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
