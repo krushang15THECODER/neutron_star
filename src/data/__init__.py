@@ -1,1 +1,93 @@
-﻿"""Genesis 2.0 Neutron Star package placeholder."""
+﻿"""Reusable, schema-agnostic dataset ingestion framework.
+
+Separates loading (``loaders``), configurable mapping (``mapping``),
+validation/inspection (``validation``), and reporting (``reporting``).
+"""
+
+from .loaders import (
+    SUPPORTED_FORMATS,
+    compute_sha256,
+    detect_format,
+    is_parquet_available,
+    load_csv,
+    load_dataset,
+    load_json,
+    load_jsonl,
+    load_parquet,
+)
+from .mapping import apply_field_mapping
+from .models import (
+    DatasetIngestionError,
+    DatasetMetadata,
+    DatasetSummary,
+    DuplicateGroup,
+    DuplicateReport,
+    FieldMapping,
+    FieldMappingError,
+    LoadedDataset,
+    MalformedRecordError,
+    MappedRecord,
+    MissingDependencyError,
+    MissingFieldInfo,
+    MissingValueReport,
+    SchemaFieldInfo,
+    SchemaReport,
+    TextFieldStats,
+    UnsupportedFormatError,
+    ValidationReport,
+    freeze_value,
+    unfreeze_value,
+)
+from .reporting import (
+    format_summary_text,
+    summarize_dataset,
+    summary_to_dict,
+    write_summary_json,
+)
+from .validation import (
+    detect_duplicates,
+    detect_missing_values,
+    inspect_schema,
+    validate_dataset,
+)
+
+__all__ = [
+    "SUPPORTED_FORMATS",
+    "DatasetIngestionError",
+    "DatasetMetadata",
+    "DatasetSummary",
+    "DuplicateGroup",
+    "DuplicateReport",
+    "FieldMapping",
+    "FieldMappingError",
+    "LoadedDataset",
+    "MalformedRecordError",
+    "MappedRecord",
+    "MissingDependencyError",
+    "MissingFieldInfo",
+    "MissingValueReport",
+    "SchemaFieldInfo",
+    "SchemaReport",
+    "TextFieldStats",
+    "UnsupportedFormatError",
+    "ValidationReport",
+    "apply_field_mapping",
+    "compute_sha256",
+    "detect_duplicates",
+    "detect_format",
+    "detect_missing_values",
+    "format_summary_text",
+    "freeze_value",
+    "inspect_schema",
+    "is_parquet_available",
+    "load_csv",
+    "load_dataset",
+    "load_json",
+    "load_jsonl",
+    "load_parquet",
+    "summarize_dataset",
+    "summary_to_dict",
+    "unfreeze_value",
+    "validate_dataset",
+    "write_summary_json",
+]

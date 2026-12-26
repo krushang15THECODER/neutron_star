@@ -74,6 +74,7 @@ D:\neutron_star\
 4. [RESEARCH_PLAN.md](RESEARCH_PLAN.md) — Phased execution plan (Foundation → Inspection → Baseline Eval → Data Pipeline → Iteration).
 5. [DATASET_EXPLORATION_PLAN.md](DATASET_EXPLORATION_PLAN.md) — Structured exploration checklist for Datasets A, B, and C.
 6. [DATA_SCHEMA.md](DATA_SCHEMA.md) — Verified card-level fields, unverified fields (`PENDING`), and canonical record design.
+7. [docs/DATA_INGESTION.md](docs/DATA_INGESTION.md) — Reusable, schema-agnostic dataset ingestion framework (`src/data/`) usage and limitations.
 
 ---
 
